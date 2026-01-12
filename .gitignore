@@ -1,6 +1,7 @@
-node modules
+node_modules
 .env
 .DS_Store
+npm-debug.log
 public/members
+public/plans
 public/instructors
-public/plans   
